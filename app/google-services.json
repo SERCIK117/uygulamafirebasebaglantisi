@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "655189262507",
+    "project_id": "nesnetabanli-dae49",
+    "storage_bucket": "nesnetabanli-dae49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655189262507:android:b37fb51282eb6dd38137ee",
+        "android_client_info": {
+          "package_name": "com.example.nesnetanabnlproje"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtIYZO36Zept-IFk-ZuCohJDlpMnuKwQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
